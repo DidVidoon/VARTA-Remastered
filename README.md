@@ -1,12 +1,23 @@
 # VARTA Remastered
 
-Попередня назва — Varta Remaster. Для переходу з 0.1.6 на першу версію з новою назвою встановіть ZIP вручну та перезапустіть Decky. Технічна папка `varta-remaster` залишається незмінною.
+**Незалежний проєкт DidVidoon для Steam Deck.** Це стороння розробка на основі [VARTA 1.0.22](https://github.com/HARd/varta-decky/tree/v1.0.22). Проєкт не має офіційного зв’язку з командами VARTA, Ігрового пристанку, Decky чи Valve. Згадка цих назв не означає схвалення плагіна. Окремий дозвіл на використання назви VARTA у назві проєкту наразі не підтверджено.
 
-Незалежний плагін для Steam Deck на основі [VARTA](https://github.com/HARd/varta-decky/tree/v1.0.22). Показує позначки на обкладинках у бібліотеці, крамниці та списку бажаного. Ручний сканер показує результати без видалення ігор і телеметрії плагіна.
+Плагін показує позначки на обкладинках у бібліотеці, крамниці та списку бажаного Steam. Ручний сканер показує результати без видалення ігор і телеметрії плагіна.
+
+## Авторство, ліцензії та джерела
+
+- [MIT та авторські повідомлення](LICENSE) · [Сторонній код і графіка](THIRD_PARTY_NOTICES.md).
+- **@decky/api 1.2.0 та @decky/ui 5.0.4 від SteamDeckHomebrew Team використовуються за [LGPL 2.1](relink/api/LICENSE).** Для випусків [0.1.4](https://github.com/DidVidoon/VARTA-Remastered/releases/tag/v0.1.4) і [0.1.6](https://github.com/DidVidoon/VARTA-Remastered/releases/tag/v0.1.6) доступні [вихідні файли @decky/api](relink/api/src) і [інструкція для зміни бібліотеки та повторного компонування з JS плагіна](relink/README.md). Завантажте [комплект із цього репозиторію](https://github.com/DidVidoon/VARTA-Remastered/archive/refs/heads/main.zip) та інсталяційний ZIP відповідного випуску.
+- У цих двох випусках використані адаптовані значки Font Awesome Free 5.15.4 авторства @fontawesome за [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Зміни й посилання на оригінали зазначені в [повідомленнях про графіку](THIRD_PARTY_NOTICES.md#графіка-попередніх-випусків).
+- Джерела даних — [VARTA](https://api.varta.games/), [Ігровий пристанок](https://prystanok.com.ua/) та Steam. Плагін отримує дані під час роботи. Ліцензія коду не надає права поширювати бази цих сервісів.
+
+## Перехід зі старої версії
+
+Попередня назва — Varta Remaster. Для переходу на першу збірку з новою назвою та розширеним складом ZIP встановіть архів вручну й перезапустіть Decky. Технічна папка `varta-remaster` залишається незмінною.
 
 ## Встановлення через Decky Loader 4.0.0
 
-1. Відкрийте [останній випуск](https://github.com/DidVidoon/VARTA-Remastered/releases/latest) і завантажте на Steam Deck файл **VARTA-Remastered-версія.zip** (для випусків до 0.1.6 включно — **Varta-Remaster-версія.zip**). Залиште його запакованим. Автоматичні архіви **Source code** містять тільки матеріали цього репозиторію випусків.
+1. Відкрийте [останній випуск](https://github.com/DidVidoon/VARTA-Remastered/releases/latest) і завантажте на Steam Deck файл **VARTA-Remastered-версія.zip** (для випусків до 0.1.6 включно — **Varta-Remaster-версія.zip**). Залиште його запакованим. Архіви **Source code** з GitHub для встановлення в Decky не підходять.
 2. Вимкніть оригінальну VARTA, якщо вона активна, щоб уникнути дублювання позначок.
 3. Увімкніть Developer mode в налаштуваннях Decky. Відкрийте **Developer → Third-Party Plugins → Install Plugin from ZIP File → Browse** і виберіть архів.
 
