@@ -6,7 +6,7 @@
 
 ## Встановлення через Decky Loader 4.0.0
 
-1. Відкрийте [останній випуск](https://github.com/DidVidoon/varta-remaster/releases/latest) і завантажте на Steam Deck файл **VARTA-Remastered-версія.zip** (для випусків до 0.1.6 включно — **Varta-Remaster-версія.zip**). Залиште його запакованим. Автоматичні архіви **Source code** містять тільки матеріали цього репозиторію випусків.
+1. Відкрийте [останній випуск](https://github.com/DidVidoon/VARTA-Remastered/releases/latest) і завантажте на Steam Deck файл **VARTA-Remastered-версія.zip** (для випусків до 0.1.6 включно — **Varta-Remaster-версія.zip**). Залиште його запакованим. Автоматичні архіви **Source code** містять тільки матеріали цього репозиторію випусків.
 2. Вимкніть оригінальну VARTA, якщо вона активна, щоб уникнути дублювання позначок.
 3. Увімкніть Developer mode в налаштуваннях Decky. Відкрийте **Developer → Third-Party Plugins → Install Plugin from ZIP File → Browse** і виберіть архів.
 
