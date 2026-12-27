@@ -1,10 +1,12 @@
-# Varta Remaster
+# VARTA Remastered
+
+Попередня назва — Varta Remaster. Для переходу з 0.1.6 на першу версію з новою назвою встановіть ZIP вручну та перезапустіть Decky. Технічна папка `varta-remaster` залишається незмінною.
 
 Незалежний плагін для Steam Deck на основі [VARTA](https://github.com/HARd/varta-decky/tree/v1.0.22). Показує позначки на обкладинках у бібліотеці, крамниці та списку бажаного. Ручний сканер показує результати без видалення ігор і телеметрії плагіна.
 
 ## Встановлення через Decky Loader 4.0.0
 
-1. Відкрийте [останній випуск](https://github.com/DidVidoon/varta-remaster/releases/latest) і завантажте на Steam Deck файл **Varta-Remaster-версія.zip**. Залиште його запакованим. Автоматичні архіви **Source code** містять тільки матеріали цього репозиторію випусків.
+1. Відкрийте [останній випуск](https://github.com/DidVidoon/varta-remaster/releases/latest) і завантажте на Steam Deck файл **VARTA-Remastered-версія.zip** (для випусків до 0.1.6 включно — **Varta-Remaster-версія.zip**). Залиште його запакованим. Автоматичні архіви **Source code** містять тільки матеріали цього репозиторію випусків.
 2. Вимкніть оригінальну VARTA, якщо вона активна, щоб уникнути дублювання позначок.
 3. Увімкніть Developer mode в налаштуваннях Decky. Відкрийте **Developer → Third-Party Plugins → Install Plugin from ZIP File → Browse** і виберіть архів.
 
